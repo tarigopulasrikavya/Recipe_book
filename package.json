@@ -1,0 +1,10 @@
+{
+  "name": "recipebook",
+  "version": "1.0.0",
+  "scripts": {
+    "server": "cd server && node index.js",
+    "client": "cd client && node node_modules/vite/bin/vite.js",
+    "seed": "cd server && node seed.js",
+    "dev": "start cmd /k \"cd server && node index.js\" && start cmd /k \"cd client && node node_modules/vite/bin/vite.js\""
+  }
+}
